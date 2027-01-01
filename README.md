@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global artifact management, pull-through caching proxy, and software supply-chain infrastructure market is estimated at **$4.5B+ in 2027**, driven by cloud-native CI/CD acceleration, container registry sprawl, and AI model distribution. The sector is **moderately fragmented**: hyperscalers (AWS, GCP, Cloudflare) and enterprise leaders (JFrog, Sonatype) capture large enterprise budgets, while specialized startups and open-source proxies thrive across language-specific ecosystems and self-hosted build-cache workloads.
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
