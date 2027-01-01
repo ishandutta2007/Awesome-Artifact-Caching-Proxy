@@ -164,3 +164,9 @@ Star the repo if you find it useful!
 ## 📈 Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Artifact-Caching-Proxy&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Artifact-Caching-Proxy&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Artifact Caching Proxy**! If you found this curated list helpful for your DevOps, CI/CD, or platform engineering workflows, please **star, fork, and share** this repository with your team.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
