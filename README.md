@@ -1,18 +1,14 @@
-# Awesome-Artifact-Caching-Proxy
+# Awesome Artifact Caching Proxy
 
-## Top Artifact Caching & Proxy Ecosystem
+## Best Artifact Caching Proxies, Pull-Through Container Registries & Package Mirrors
 
+**Curated List of Enterprise SaaS Platforms & Open-Source GitHub Projects**  
 
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-
-*Focused on Artifact Caching Proxies, Pull-Through Container Registries, Package Mirroring (npm, PyPI, Maven, Go, Cargo, NuGet) & Build Cache Acceleration*  
+*Focused on Pull-Through Container Registries, Package Mirroring (npm, PyPI, Maven, Go, Cargo, NuGet, APT/RPM), AI Model Weight Caching & Distributed CI/CD Build Cache Acceleration*  
 
 **Last updated: January 2027**
 
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Artifact Caching & Proxy**. These tools cache and proxy upstream container images, language packages (npm, PyPI, Maven, Go, Cargo, RubyGems, NuGet, APT/RPM), AI model weights, and compiler/build artifacts locally or at the edge—eliminating external registry rate limits, accelerating CI/CD pipelines, guaranteeing reproducible builds during upstream outages, and enforcing supply-chain security policies.
+This repository tracks the top **SaaS platforms** and **open-source projects** for **Artifact Caching & Pull-Through Proxies**. These tools cache and proxy upstream Docker/OCI container images, language packages (npm, PyPI, Maven, Go, Cargo, RubyGems, NuGet, APT/RPM), AI model weights, and compiler/build artifacts locally or at the edge—eliminating Docker Hub rate limits, accelerating CI/CD pipelines, guaranteeing reproducible builds during upstream outages, and enforcing software supply-chain security policies.
 
 
 
