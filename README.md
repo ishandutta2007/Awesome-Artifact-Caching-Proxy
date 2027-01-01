@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[JFrog Caching and Proxy Services (Artifactory)](https://jfrog.com)**  
-
-  Enterprise universal artifact repository manager offering smart remote repositories, edge caching nodes, pull-through proxies for 30+ package formats, and integrated Xray security curation.
-
-
-
-- **[Sonatype Nexus Repository (Pro & Cloud)](https://sonatype.com)**  
-
-  Enterprise binary and artifact repository manager providing high-speed proxy caching, repository grouping, cleanup policies, and firewall gating across Maven, npm, Docker, PyPI, and NuGet.
-
-
-
-- **[Cloudsmith](https://cloudsmith.com)**  
-
-  Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN caching, upstream package proxying, provenance verification, and fine-grained entitlement tokens.
-
-
-
-- **[Cloudflare Cache (CDN & R2 Edge Caching)](https://cloudflare.com)**  
-
-  Global edge caching network accelerating static binaries, container layers, and release artifacts with tiered caching, custom cache keys, and zero-egress R2 storage integration.
-
-
-
-- **[Fastly](https://fastly.com)**  
-
-  Real-time edge cloud and programmable CDN powering package registries (including PyPI, RubyGems, and npm) with instant cache purging and VCL-based origin shielding.
-
-
-
-- **[Inedo ProGet](https://inedo.com)**  
-
-  Self-hosted and cloud-ready universal package manager supporting proxy feeds, package caching, license/vulnerability filtering, and connector rules for NuGet, npm, Docker, PyPI, and Maven.
-
-
-
-- **[AWS CodeArtifact](https://amazon.com)**  
-
-  Managed AWS artifact repository service acting as an upstream caching proxy for public registries (npm, PyPI, Maven, NuGet, Cargo) with IAM access controls and VPC endpoint isolation.
-
-
-
-- **[Google Cloud Artifact Registry (Remote Repositories)](https://google.com)**  
-
-  Fully managed GCP registry supporting pull-through caching and virtual repositories for Docker images, Maven, npm, Python, APT, and Yum packages.
-
-
-
-- **[BuildBuddy (Remote Build Cache)](https://buildbuddy.io)**  
-
-  Managed and enterprise remote build caching and execution platform accelerating Bazel and build-system artifact reuse across distributed engineering teams.
-
-
-
-- **[Depot (Managed Container & Build Cache)](https://depot.dev)**  
-
-  Cloud-accelerated container build and remote caching service offering persistent multi-architecture layer caches and fast registry push/pull performance.
+| Product | Description | Pricing | Free Tier Limit |
+| --- | --- | --- | --- |
+| **[JFrog Caching and Proxy Services (Artifactory)](https://jfrog.com)** | Enterprise universal artifact repository manager offering smart remote repositories, edge caching nodes, pull-through proxies for 30+ package formats, and integrated Xray security curation. | `$150/mo` (Pro) | `10 GB storage, 10 GB/mo transfer, 10 users` |
+| **[Sonatype Nexus Repository (Pro & Cloud)](https://sonatype.com)** | Enterprise binary and artifact repository manager providing high-speed proxy caching, repository grouping, cleanup policies, and firewall gating across Maven, npm, Docker, PyPI, and NuGet. | `$160/mo` (Cloud) | `14-day free trial (Cloud); Nexus OSS free forever (self-hosted)` |
+| **[Cloudsmith](https://cloudsmith.com)** | Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN caching, upstream package proxying, provenance verification, and fine-grained entitlement tokens. | `$49/mo` (Core) | `2 GB storage, 2 GB/mo bandwidth, 1 user` |
+| **[Cloudflare Cache (CDN & R2 Edge Caching)](https://cloudflare.com)** | Global edge caching network accelerating static binaries, container layers, and release artifacts with tiered caching, custom cache keys, and zero-egress R2 storage integration. | `$20/mo` (Pro) + `$0.015/GB/mo` R2 | `Unlimited CDN bandwidth (Free plan); 10 GB/mo R2 storage` |
+| **[Fastly](https://fastly.com)** | Real-time edge cloud and programmable CDN powering package registries (including PyPI, RubyGems, and npm) with instant cache purging and VCL-based origin shielding. | `$50/mo` (Starter) | `$50/mo free credit, up to 100 GB/mo bandwidth` |
+| **[Inedo ProGet](https://inedo.com)** | Self-hosted and cloud-ready universal package manager supporting proxy feeds, package caching, license/vulnerability filtering, and connector rules for NuGet, npm, Docker, PyPI, and Maven. | `$208/mo` (`$2,495/yr` Basic) | `Free forever edition: 1 server, unlimited packages & feeds` |
+| **[AWS CodeArtifact](https://amazon.com)** | Managed AWS artifact repository service acting as an upstream caching proxy for public registries (npm, PyPI, Maven, NuGet, Cargo) with IAM access controls and VPC endpoint isolation. | `$0.05/GB/mo` storage + `$0.09/GB` transfer | `2 GB storage/mo and 100,000 requests/mo free` |
+| **[Google Cloud Artifact Registry (Remote Repositories)](https://google.com)** | Fully managed GCP registry supporting pull-through caching and virtual repositories for Docker images, Maven, npm, Python, APT, and Yum packages. | `$0.10/GB/mo` storage + `$0.12/GB` egress | `0.5 GB storage/mo free forever` |
+| **[BuildBuddy (Remote Build Cache)](https://buildbuddy.io)** | Managed and enterprise remote build caching and execution platform accelerating Bazel and build-system artifact reuse across distributed engineering teams. | `$25/user/mo` (Team) | `100 GB cache, 200 GB/mo transfer, up to 5 users` |
+| **[Depot (Managed Container & Build Cache)](https://depot.dev)** | Cloud-accelerated container build and remote caching service offering persistent multi-architecture layer caches and fast registry push/pull performance. | `$20/mo` (Developer) | `50 GB cache storage, 200 build minutes/mo` |
 
 
 
