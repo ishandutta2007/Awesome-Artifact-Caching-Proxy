@@ -160,3 +160,7 @@ Star the repo if you find it useful!
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Artifact-Caching-Proxy&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Artifact-Caching-Proxy&type=date&legend=top-left)
