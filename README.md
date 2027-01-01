@@ -63,117 +63,71 @@ The global artifact management, pull-through caching proxy, and software supply-
 
 ## Open-Source GitHub Projects
 
+- **[Gitea Package Registry](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
+  Lightweight self-hosted Git and package registry supporting 20+ package managers (npm, PyPI, Cargo, Maven, NuGet, Go, OCI) out of the box.
 
+- **[nginx Proxy Cache](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+  High-throughput HTTP reverse-proxy caching for static releases, GitHub assets, and binary mirrors.
 
-- **[Harbor](https://github.com)**  
-
+- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF graduated open-source OCI registry featuring native pull-through proxy caching for Docker Hub, Quay, GHCR, and ECR alongside Trivy vulnerability scanning and Cosign verification.
 
-
-
-- **[Verdaccio](https://github.com)**  
-
+- **[Verdaccio](https://github.com/verdaccio/verdaccio)** [![GitHub stars](https://img.shields.io/github/stars/verdaccio/verdaccio?style=social&color=white)](https://github.com/verdaccio/verdaccio/stargazers)  
   Lightweight, zero-config open-source private npm proxy registry that caches downloaded packages locally, hosts private packages, and integrates with custom auth plugins.
 
+- **[sccache (Mozilla)](https://github.com/mozilla/sccache)** [![GitHub stars](https://img.shields.io/github/stars/mozilla/sccache?style=social&color=white)](https://github.com/mozilla/sccache/stargazers)  
+  Open-source shared compilation cache wrapper (`ccache`-like) supporting Rust, C/C++, and CUDA with distributed S3, Redis, GCS, and Azure Blob storage backends.
 
-
-- **[Athens (Go Module Proxy)](https://github.com)**  
-
-  Open-source Go module proxy server implementing the `GOPROXY` protocol to cache upstream public modules, protect against deleted upstream tags, and serve private VCS modules.
-
-
-
-- **[devpi](https://github.com)**  
-
-  Feature-rich open-source PyPI server and caching proxy supporting index inheritance, fast local wheel caching, private package uploads, and automated `tox` test result attachment.
-
-
-
-- **[Sonatype Nexus Repository OSS](https://github.com)**  
-
-  Widely deployed open-source universal repository manager supporting proxy, hosted, and group repositories for Maven, npm, PyPI, Docker, NuGet, APT, Yum, and Raw artifacts.
-
-
-
-- **[Pulp Project](https://github.com)**  
-
-  Scalable open-source artifact and content repository manager supporting pull-through caching, mirroring, and atomic versioning for RPM, DEB, PyPI, Container, Ansible, and File repositories.
-
-
-
-- **[CNCF Distribution (Docker Registry)](https://github.com)**  
-
+- **[CNCF Distribution (Docker Registry)](https://github.com/distribution/distribution)** [![GitHub stars](https://img.shields.io/github/stars/distribution/distribution?style=social&color=white)](https://github.com/distribution/distribution/stargazers)  
   Official open-source OCI Distribution specification reference implementation configurable as a pull-through mirror cache for Docker Hub and upstream container registries.
 
-
-
-- **[Zot Registry](https://github.com)**  
-
-  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in upstream synchronization, pull-through caching, and inline Trivy/Cosign extensions.
-
-
-
-- **[Reposilite](https://github.com)**  
-
-  Lightweight, low-footprint open-source repository manager for Maven and JVM artifacts featuring remote repository proxying, caching, and a modern web dashboard.
-
-
-
-- **[Apt-Cacher NG](https://debian.org)**  
-
-  Dedicated open-source caching proxy specialized for Debian/Ubuntu (`apt`) and Linux distribution package repositories to eliminate redundant WAN downloads across build fleets.
-
-
-
-- **[Squid Proxy (Artifact & Package Caching)](https://github.com)**  
-
-  Battle-tested open-source HTTP/HTTPS forward caching proxy frequently deployed with TLS Bump and large disk caches to accelerate OS updates, tarballs, and binary downloads.
-
-
-
-- **[Spegel](https://github.com)**  
-
-  Stateless, peer-to-peer open-source OCI registry mirror for Kubernetes that enables nodes to share and pull cached container image layers locally without external registry round-trips.
-
-
-
-- **[Dragonfly (CNCF)](https://github.com)**  
-
+- **[Dragonfly (CNCF)](https://github.com/dragonflyoss/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflyoss/dragonfly?style=social&color=white)](https://github.com/dragonflyoss/dragonfly/stargazers)  
   CNCF P2P-based intelligent file and container image distribution system accelerating large AI model weight and image pulls across massive clusters with local peer caching.
 
+- **[Athens (Go Module Proxy)](https://github.com/gomods/athens)** [![GitHub stars](https://img.shields.io/github/stars/gomods/athens?style=social&color=white)](https://github.com/gomods/athens/stargazers)  
+  Open-source Go module proxy server implementing the `GOPROXY` protocol to cache upstream public modules, protect against deleted upstream tags, and serve private VCS modules.
 
+- **[Squid Proxy (Artifact & Package Caching)](https://github.com/squid-cache/squid)** [![GitHub stars](https://img.shields.io/github/stars/squid-cache/squid?style=social&color=white)](https://github.com/squid-cache/squid/stargazers)  
+  Battle-tested open-source HTTP/HTTPS forward caching proxy frequently deployed with TLS Bump and large disk caches to accelerate OS updates, tarballs, and binary downloads.
 
-- **[sccache (Mozilla)](https://github.com)**  
+- **[Zot Registry](https://github.com/project-zot/zot)** [![GitHub stars](https://img.shields.io/github/stars/project-zot/zot?style=social&color=white)](https://github.com/project-zot/zot/stargazers)  
+  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in upstream synchronization, pull-through caching, and inline Trivy/Cosign extensions.
 
-  Open-source shared compilation cache wrapper (ccache-like) supporting Rust, C/C++, and CUDA with distributed S3, Redis, GCS, and Azure Blob storage backends.
-
-
-
-- **[Bazel Remote Cache (`bazel-remote`)](https://github.com)**  
-
+- **[Bazel Remote Cache (`bazel-remote`)](https://github.com/buchgr/bazel-remote)** [![GitHub stars](https://img.shields.io/github/stars/buchgr/bazel-remote?style=social&color=white)](https://github.com/buchgr/bazel-remote/stargazers)  
   High-performance open-source HTTP/1.1 and gRPC remote build artifact cache for Bazel, Buck2, and Pants featuring LRU disk eviction and S3/GCS cloud proxying.
 
+- **[Spegel](https://github.com/spegel-org/spegel)** [![GitHub stars](https://img.shields.io/github/stars/spegel-org/spegel?style=social&color=white)](https://github.com/spegel-org/spegel/stargazers)  
+  Stateless, peer-to-peer open-source OCI registry mirror for Kubernetes that enables nodes to share and pull cached container image layers locally without external registry round-trips.
 
+- **[Sonatype Nexus Repository OSS](https://github.com/sonatype/nexus-public)** [![GitHub stars](https://img.shields.io/github/stars/sonatype/nexus-public?style=social&color=white)](https://github.com/sonatype/nexus-public/stargazers)  
+  Widely deployed open-source universal repository manager supporting proxy, hosted, and group repositories for Maven, npm, PyPI, Docker, NuGet, APT, Yum, and Raw artifacts.
 
-- **[Turborepo Remote Cache (Open-Source Servers)](https://github.com)**  
+- **[Reposilite](https://github.com/dzikoysk/reposilite)** [![GitHub stars](https://img.shields.io/github/stars/dzikoysk/reposilite?style=social&color=white)](https://github.com/dzikoysk/reposilite/stargazers)  
+  Lightweight, low-footprint open-source repository manager for Maven and JVM artifacts featuring remote repository proxying, caching, and a modern web dashboard.
 
+- **[Turborepo Remote Cache (Open-Source Server)](https://github.com/ducktors/turborepo-remote-cache)** [![GitHub stars](https://img.shields.io/github/stars/ducktors/turborepo-remote-cache?style=social&color=white)](https://github.com/ducktors/turborepo-remote-cache/stargazers)  
   Self-hosted open-source remote caching API implementation enabling monorepo teams to share compiled JavaScript/TypeScript build artifacts across CI runners and developer machines.
 
+- **[devpi](https://github.com/devpi/devpi)** [![GitHub stars](https://img.shields.io/github/stars/devpi/devpi?style=social&color=white)](https://github.com/devpi/devpi/stargazers)  
+  Feature-rich open-source PyPI server and caching proxy supporting index inheritance, fast local wheel caching, private package uploads, and automated `tox` test result attachment.
 
+- **[Pypi-server (`pypiserver`)](https://github.com/pypiserver/pypiserver)** [![GitHub stars](https://img.shields.io/github/stars/pypiserver/pypiserver?style=social&color=white)](https://github.com/pypiserver/pypiserver/stargazers)  
+  Minimal, ultra-lightweight local Python package server with upstream PyPI fallback redirects.
 
-### Additional Strong Open-Source Options
+- **[Pulp Project](https://github.com/pulp/pulpcore)** [![GitHub stars](https://img.shields.io/github/stars/pulp/pulpcore?style=social&color=white)](https://github.com/pulp/pulpcore/stargazers)  
+  Scalable open-source artifact and content repository manager supporting pull-through caching, mirroring, and atomic versioning for RPM, DEB, PyPI, Container, Ansible, and File repositories.
 
+- **[kellnr](https://github.com/kellnr/kellnr)** [![GitHub stars](https://img.shields.io/github/stars/kellnr/kellnr?style=social&color=white)](https://github.com/kellnr/kellnr/stargazers)  
+  Self-hosted Rust Cargo crate registry and `crates.io` caching proxy written in Rust.
 
+- **[Harmonia (Nix Binary Cache)](https://github.com/nix-community/harmonia)** [![GitHub stars](https://img.shields.io/github/stars/nix-community/harmonia?style=social&color=white)](https://github.com/nix-community/harmonia/stargazers)  
+  Fast Nix binary cache server written in Rust for serving and proxying Nix store paths across distributed build fleets.
 
-- **[Pypi-server (`pypiserver`)](https://github.com)** for a minimal, ultra-lightweight local Python package server with upstream PyPI fallback redirects.
+- **[Apt-Cacher NG](https://www.unix-ag.uni-kl.de/~bloch/acng/)**  
+  Dedicated open-source caching proxy specialized for Debian/Ubuntu (`apt`) and Linux distribution package repositories to eliminate redundant WAN downloads across build fleets.
 
-- **[kellnr](https://github.com)** for a self-hosted Rust Cargo crate registry and crates.io caching proxy written in Rust.
-
-- **[GitLab Package Registry / Dependency Proxy](https://gitlab.com)** for built-in pull-through caching of Docker Hub and Maven artifacts inside self-hosted GitLab instances.
-
-- **[Gitea Package Registry](https://github.com)** for a lightweight self-hosted registry supporting 20+ package managers (npm, PyPI, Cargo, Maven, NuGet, Go, OCI) out of the box.
-
-- **[nginx Proxy Cache](https://github.com)** for high-throughput HTTP reverse-proxy caching of static releases, GitHub assets, and binary mirrors.
+- **[GitLab Package Registry / Dependency Proxy](https://gitlab.com/gitlab-org/gitlab)**  
+  Built-in pull-through caching of Docker Hub and Maven artifacts inside self-hosted GitLab instances.
 
 
 
