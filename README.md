@@ -1,2 +1,126 @@
 # Awesome-Artifact-Caching-Proxy
 
+# Top Artifact Caching & Proxy Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Artifact Caching Proxies, Pull-Through Container Registries, Package Mirroring (npm, PyPI, Maven, Go, Cargo, NuGet) & Build Cache Acceleration*  
+**Last updated: January 2027**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Artifact Caching & Proxy**. These tools cache and proxy upstream container images, language packages (npm, PyPI, Maven, Go, Cargo, RubyGems, NuGet, APT/RPM), AI model weights, and compiler/build artifacts locally or at the edge—eliminating external registry rate limits, accelerating CI/CD pipelines, guaranteeing reproducible builds during upstream outages, and enforcing supply-chain security policies.
+
+**Examples** include JFrog Caching and Proxy Services, Sonatype Nexus, Cloudsmith, Cloudflare Cache, Fastly, Verdaccio, Athens Go Proxy, DevPI, ProGet, and Harbor (the category leaders). 
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, multi-format package proxying, pull-through OCI/Docker container caches, distributed build caches (Bazel/Gradle/Turborepo/sccache), and air-gapped Linux package mirrors — ideal for DevOps engineers, platform architects, CI/CD maintainers, and SRE teams.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[JFrog Caching and Proxy Services (Artifactory)](https://jfrog.com)**  
+  Enterprise universal artifact repository manager offering smart remote repositories, edge caching nodes, pull-through proxies for 30+ package formats, and integrated Xray security curation.
+
+- **[Sonatype Nexus Repository (Pro & Cloud)](https://sonatype.com)**  
+  Enterprise binary and artifact repository manager providing high-speed proxy caching, repository grouping, cleanup policies, and firewall gating across Maven, npm, Docker, PyPI, and NuGet.
+
+- **[Cloudsmith](https://cloudsmith.com)**  
+  Cloud-native, multi-tenant universal artifact management platform featuring global edge CDN caching, upstream package proxying, provenance verification, and fine-grained entitlement tokens.
+
+- **[Cloudflare Cache (CDN & R2 Edge Caching)](https://cloudflare.com)**  
+  Global edge caching network accelerating static binaries, container layers, and release artifacts with tiered caching, custom cache keys, and zero-egress R2 storage integration.
+
+- **[Fastly](https://fastly.com)**  
+  Real-time edge cloud and programmable CDN powering package registries (including PyPI, RubyGems, and npm) with instant cache purging and VCL-based origin shielding.
+
+- **[Inedo ProGet](https://inedo.com)**  
+  Self-hosted and cloud-ready universal package manager supporting proxy feeds, package caching, license/vulnerability filtering, and connector rules for NuGet, npm, Docker, PyPI, and Maven.
+
+- **[AWS CodeArtifact](https://amazon.com)**  
+  Managed AWS artifact repository service acting as an upstream caching proxy for public registries (npm, PyPI, Maven, NuGet, Cargo) with IAM access controls and VPC endpoint isolation.
+
+- **[Google Cloud Artifact Registry (Remote Repositories)](https://google.com)**  
+  Fully managed GCP registry supporting pull-through caching and virtual repositories for Docker images, Maven, npm, Python, APT, and Yum packages.
+
+- **[BuildBuddy (Remote Build Cache)](https://buildbuddy.io)**  
+  Managed and enterprise remote build caching and execution platform accelerating Bazel and build-system artifact reuse across distributed engineering teams.
+
+- **[Depot (Managed Container & Build Cache)](https://depot.dev)**  
+  Cloud-accelerated container build and remote caching service offering persistent multi-architecture layer caches and fast registry push/pull performance.
+
+## Open-Source GitHub Projects
+
+- **[Harbor](https://github.com)**  
+  CNCF graduated open-source OCI registry featuring native pull-through proxy caching for Docker Hub, Quay, GHCR, and ECR alongside Trivy vulnerability scanning and Cosign verification.
+
+- **[Verdaccio](https://github.com)**  
+  Lightweight, zero-config open-source private npm proxy registry that caches downloaded packages locally, hosts private packages, and integrates with custom auth plugins.
+
+- **[Athens (Go Module Proxy)](https://github.com)**  
+  Open-source Go module proxy server implementing the `GOPROXY` protocol to cache upstream public modules, protect against deleted upstream tags, and serve private VCS modules.
+
+- **[devpi](https://github.com)**  
+  Feature-rich open-source PyPI server and caching proxy supporting index inheritance, fast local wheel caching, private package uploads, and automated `tox` test result attachment.
+
+- **[Sonatype Nexus Repository OSS](https://github.com)**  
+  Widely deployed open-source universal repository manager supporting proxy, hosted, and group repositories for Maven, npm, PyPI, Docker, NuGet, APT, Yum, and Raw artifacts.
+
+- **[Pulp Project](https://github.com)**  
+  Scalable open-source artifact and content repository manager supporting pull-through caching, mirroring, and atomic versioning for RPM, DEB, PyPI, Container, Ansible, and File repositories.
+
+- **[CNCF Distribution (Docker Registry)](https://github.com)**  
+  Official open-source OCI Distribution specification reference implementation configurable as a pull-through mirror cache for Docker Hub and upstream container registries.
+
+- **[Zot Registry](https://github.com)**  
+  Vendor-neutral, OCI-native open-source container and artifact registry featuring built-in upstream synchronization, pull-through caching, and inline Trivy/Cosign extensions.
+
+- **[Reposilite](https://github.com)**  
+  Lightweight, low-footprint open-source repository manager for Maven and JVM artifacts featuring remote repository proxying, caching, and a modern web dashboard.
+
+- **[Apt-Cacher NG](https://debian.org)**  
+  Dedicated open-source caching proxy specialized for Debian/Ubuntu (`apt`) and Linux distribution package repositories to eliminate redundant WAN downloads across build fleets.
+
+- **[Squid Proxy (Artifact & Package Caching)](https://github.com)**  
+  Battle-tested open-source HTTP/HTTPS forward caching proxy frequently deployed with TLS Bump and large disk caches to accelerate OS updates, tarballs, and binary downloads.
+
+- **[Spegel](https://github.com)**  
+  Stateless, peer-to-peer open-source OCI registry mirror for Kubernetes that enables nodes to share and pull cached container image layers locally without external registry round-trips.
+
+- **[Dragonfly (CNCF)](https://github.com)**  
+  CNCF P2P-based intelligent file and container image distribution system accelerating large AI model weight and image pulls across massive clusters with local peer caching.
+
+- **[sccache (Mozilla)](https://github.com)**  
+  Open-source shared compilation cache wrapper (ccache-like) supporting Rust, C/C++, and CUDA with distributed S3, Redis, GCS, and Azure Blob storage backends.
+
+- **[Bazel Remote Cache (`bazel-remote`)](https://github.com)**  
+  High-performance open-source HTTP/1.1 and gRPC remote build artifact cache for Bazel, Buck2, and Pants featuring LRU disk eviction and S3/GCS cloud proxying.
+
+- **[Turborepo Remote Cache (Open-Source Servers)](https://github.com)**  
+  Self-hosted open-source remote caching API implementation enabling monorepo teams to share compiled JavaScript/TypeScript build artifacts across CI runners and developer machines.
+
+### Additional Strong Open-Source Options
+
+- **[Pypi-server (`pypiserver`)](https://github.com)** for a minimal, ultra-lightweight local Python package server with upstream PyPI fallback redirects.
+- **[kellnr](https://github.com)** for a self-hosted Rust Cargo crate registry and crates.io caching proxy written in Rust.
+- **[GitLab Package Registry / Dependency Proxy](https://gitlab.com)** for built-in pull-through caching of Docker Hub and Maven artifacts inside self-hosted GitLab instances.
+- **[Gitea Package Registry](https://github.com)** for a lightweight self-hosted registry supporting 20+ package managers (npm, PyPI, Cargo, Maven, NuGet, Go, OCI) out of the box.
+- **[nginx Proxy Cache](https://github.com)** for high-throughput HTTP reverse-proxy caching of static releases, GitHub assets, and binary mirrors.
+
+**Frameworks for building custom systems**: Combine **Harbor** or **Zot** (pull-through container/OCI proxy) with **Verdaccio + devpi + Athens** (language package caches), **Dragonfly** (P2P cluster layer distribution), and **bazel-remote / sccache** (distributed build artifact caching) for an end-to-end self-hosted artifact caching and proxy infrastructure.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
