@@ -1,3 +1,5 @@
+![Awesome Artifact Caching Proxy Banner](assets/banner.svg)
+
 # Awesome Artifact Caching Proxy
 
 ## Best Artifact Caching Proxies, Pull-Through Container Registries & Package Mirrors
